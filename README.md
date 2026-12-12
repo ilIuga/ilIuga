@@ -16,12 +16,3 @@
 ⠀⠀⠀⠀⠸⠀⠀⠀⠀⠉⠀⢳⣧⡛⠉⠉⠳⡘⠀⡽⠈⡄⠀⡀⠀⢀⣇⠀⠀⠀⠀⠀⠀
  
 
- 
-
-
-<img width="700" height="150" alt="image" src="https://github.com/user-attachments/assets/d74058b9-011e-48d1-9636-a3f6f4b6d517" />
-
-
-
-<img width="86" height="60" alt="image" src="https://github.com/user-attachments/assets/0775fe3e-cbc3-4a7e-af41-6ee3bc9ab8aa" /><img width="80" height="63" alt="image" src="https://github.com/user-attachments/assets/4625fe8d-f289-4253-a52d-44f3c348b599" /><img width="83" height="65" alt="image" src="https://github.com/user-attachments/assets/baa980a3-71fd-4e65-a4f0-903cfde2ed25" />
-
