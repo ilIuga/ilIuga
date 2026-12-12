@@ -1,31 +1,19 @@
+𓌹𓆩ཐི‧⁺˚̣̣̣𑁬༺༒︎✚᭪݁  ㅤㅤ   。  ㅤㅤㅤ   𝔗𝔥𝔢𝔶'𝔡 𝔱𝔥𝔦𝔫𝔨 𝔱𝔥𝔞𝔱 ℑ'𝔡 𝔣𝔦𝔫𝔞𝔩𝔩𝔶 𝔩𝔬𝔰𝔱 𝔦𝔱 𝔠𝔬𝔪𝔭𝔩𝔢𝔱𝔢𝔩𝔶    ㅤㅤㅤ   ཀ⠀⠀⠀⠀༒︎༻໒˚̣̣̣⁺‧ཋྀ𓆪𓌺⠀⠀
 
-
- <div align="center">  
-<img width="690" height="185" alt="image" src="https://github.com/user-attachments/assets/79ddc9c3-28b6-4fed-877f-5d8c4479aa4b" />
-
-
-
-$\color{#1b7063}{\text{  .  .   ⋆˚｡˚　ᵛⁱᵉʷ ᵒⁿ ᵈᵃʳᵏ ᵐᵒᵈᵉ, }}$  $\color{#3b8c7f}{\text{ 　 　˚　　. ݁₊ ⊹ . ݁˖ . ݁　　 . ⋆. ࿐࿔﹒﹒﹒    }}$ $\color{#0e5247}{\text{ 　˚　　. ݁₊ ⊹ . ݁˖ . ݁　　 . ⋆. ࿐࿔﹒﹒﹒    }}$ 
- 
- 
- 
-<img width="403" height="339" alt="image" src="https://github.com/user-attachments/assets/fdfb81d6-d77d-404d-89cb-a0e0ea908308" />
-
-
-
-   
-$\color{#16574d}{\text{    ʰᵒˡᵈ ‎ ‎ ‎　　  }}$ $\color{#1f7d6e}{\text{    ᵖⁱᵉᶜᵉˢ‎ ‎ ‎  ‎ 　　  }}$ $\color{#289c8a}{\text{     ᵒᶠ‎ ‎ ‎     ᵐᵉ    　　　  }}$  ![](https://komarev.com/ghpvc/?username=h3venly4&label=˚sillybillys!˚&color=2f9e8d&style=plastic)  $\color{#16574d}{\text{ ‎ ‎ ‎    ‎ ‎ ‎    ᵗⁱˡˡ ‎ ‎ ‎    ᵗʰᵉʸ ᵇᵉᶜᵒᵐᵉ‎ ‎ ‎    ‎ ‎ ‎     ᵗᵒᵒ ‎ ‎ ‎    ʰᵉᵃᵛʸ }}$
-
-$\color{#34916f}{\text{     ⋆˚｡˚　　　　. ݁₊ ⊹ . ݁˖ . ݁　　　.　　. 　 ˚　.　　　　　 . 　　 　˚　　. ݁₊ ⊹ . ݁˖ . ݁　　 . ⋆. ࿐࿔﹒﹒﹒    }}$ 
-
-‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ [<img width="120" height="50" alt="image" src="https://github.com/user-attachments/assets/25cf2eb7-c33a-4d8f-a10f-48c8fc6e5d34" />](https://xxzu.atabook.org)  ‎ ‎ ‎ ‎ ‎ ‎      [<img width="115" height="50" alt="image" src="https://github.com/user-attachments/assets/4894e20f-e126-4701-a054-e5b602d453de" />](https://xzuz.straw.page) ‎ ‎ ‎ ‎ ‎ ‎     [<img width="102" height="47" alt="image" src="https://github.com/user-attachments/assets/59055f17-1978-4c0a-b48e-caafac7f6443" />](https://rentry.co/xxxzu)​ ‎ ‎
-
-<div align="center">
-<img width="213" height="74" alt="ab0dae4358634e380fcb6ea227ed3c7b" src="https://github.com/user-attachments/assets/78328a2e-5f47-4d8e-937f-6e46bc134b9a" />
-
-     
-
-
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀𓌹𓆩ཐི‧⁺˚̣̣̣𑁬༺⁺˚ ཐི ༒ ཋྀ ˚ ༚
+♱⃓⋆⁺₊✧                                  ✧₊⁺⋆♱⃓
+ཐི⋆                                                ⋆ཋྀ
+✮⋆｡‧                                       ‧｡⋆✮
+˚₊‧꒰ა✩₊˚.⋆.                   .⋆.˚₊✩໒꒱‧₊˚
+𓌹𓆩ཐི‧⁺˚̣̣̣𑁬༺ ⁺˚ ཐི ༒ ཋྀ ˚⁺༻໒˚̣̣̣⁺‧ཋྀ𓆪𓌺⠀⠀⠀⠀⣴⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡠⠄⠀⠀⠀⠀⢀⡲⢷⠷⢧⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⢠⠜⠁⠀⠀⠀⠀⠀⢠⣣⡓⡉⣧⠎⠋⢖⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⣰⠃⠀⠀⠀⠀⠀⠀⠀⠈⠉⢰⣻⣷⡦⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⢀⣔⠦⣤⣇⠀⠀⠀⠀⠀⡆⠀⠀⠀⠀⠸⣙⣯⣡⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠈⠀⠀⢹⣧⣢⠀⠀⠀⠀⡇⠀⠀⠀⣤⠂⡟⠀⠀⠀⡄⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⣠⠛⠉⠀⣔⠛⣶⡟⡲⠀⠀⠀⢈⠸⣿⠃⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢰⠂⠀⠀⠀⡨⢭⢿⠋⡱⣀⡀⠀⢸⠀⡿⠀⠀⠀⠀⠀⠀⡆⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠸⠀⠀⠀⠀⠉⠀⢳⣧⡛⠉⠉⠳⡘⠀⡽⠈⡄⠀⡀⠀⢀⣇⠀⠀⠀⠀⠀⠀
  
 
  
